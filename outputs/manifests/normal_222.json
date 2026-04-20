@@ -1,0 +1,1112 @@
+{
+  "seed": 222,
+  "title": "normal",
+  "battle": {
+    "bar_count": 50,
+    "battle_slots": 2,
+    "algorithms": [
+      "bucket",
+      "stalin"
+    ],
+    "layout": "stacked",
+    "sequence_mode": "simultaneous",
+    "title": "normal",
+    "intro": {
+      "enabled": true,
+      "prompt_text": "Comment who will win!",
+      "name_vs_step_seconds": 0.7,
+      "algorithm_image_step_seconds": 1.2,
+      "prompt_hold_seconds": 1.0,
+      "assets_root": "assets/intro",
+      "images_dir": "images",
+      "sounds_dir": "sounds",
+      "name_sound_file": "name.wav",
+      "vs_sound_file": "vs.wav",
+      "prompt_sound_file": "prompt.wav"
+    },
+    "audio_enabled": true,
+    "bar_sound_min_hz": 220,
+    "bar_sound_max_hz": 880,
+    "bogo_grace_seconds": 40.0
+  },
+  "render": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "end_hold_seconds": 2.0,
+    "antialias": true
+  },
+  "video": "outputs/videos/normal_222.mp4",
+  "dataset": [
+    25,
+    50,
+    27,
+    2,
+    39,
+    48,
+    37,
+    3,
+    41,
+    46,
+    11,
+    9,
+    22,
+    18,
+    8,
+    32,
+    40,
+    44,
+    20,
+    45,
+    12,
+    17,
+    14,
+    31,
+    28,
+    21,
+    13,
+    4,
+    24,
+    5,
+    16,
+    23,
+    15,
+    29,
+    42,
+    47,
+    38,
+    7,
+    49,
+    19,
+    30,
+    6,
+    36,
+    26,
+    1,
+    34,
+    43,
+    10,
+    35,
+    33
+  ],
+  "frames": 150,
+  "finish_order": [
+    "bucket",
+    "stalin"
+  ],
+  "lane_stats": [
+    {
+      "algorithm": "bucket",
+      "comparisons": 0,
+      "swaps": 0,
+      "overwrites": 50,
+      "gave_up": false,
+      "finish_frame": 50
+    },
+    {
+      "algorithm": "stalin",
+      "comparisons": 49,
+      "swaps": 0,
+      "overwrites": 0,
+      "gave_up": false,
+      "finish_frame": 97
+    }
+  ],
+  "audio_cues": [
+    {
+      "frame_index": 0,
+      "algorithm": "bucket",
+      "value": 1
+    },
+    {
+      "frame_index": 0,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 1,
+      "algorithm": "bucket",
+      "value": 2
+    },
+    {
+      "frame_index": 1,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 2,
+      "algorithm": "bucket",
+      "value": 3
+    },
+    {
+      "frame_index": 3,
+      "algorithm": "bucket",
+      "value": 4
+    },
+    {
+      "frame_index": 3,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 4,
+      "algorithm": "bucket",
+      "value": 5
+    },
+    {
+      "frame_index": 5,
+      "algorithm": "bucket",
+      "value": 6
+    },
+    {
+      "frame_index": 5,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 6,
+      "algorithm": "bucket",
+      "value": 7
+    },
+    {
+      "frame_index": 7,
+      "algorithm": "bucket",
+      "value": 8
+    },
+    {
+      "frame_index": 7,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 8,
+      "algorithm": "bucket",
+      "value": 9
+    },
+    {
+      "frame_index": 9,
+      "algorithm": "bucket",
+      "value": 10
+    },
+    {
+      "frame_index": 9,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 10,
+      "algorithm": "bucket",
+      "value": 11
+    },
+    {
+      "frame_index": 11,
+      "algorithm": "bucket",
+      "value": 12
+    },
+    {
+      "frame_index": 11,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 12,
+      "algorithm": "bucket",
+      "value": 13
+    },
+    {
+      "frame_index": 13,
+      "algorithm": "bucket",
+      "value": 14
+    },
+    {
+      "frame_index": 13,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 14,
+      "algorithm": "bucket",
+      "value": 15
+    },
+    {
+      "frame_index": 15,
+      "algorithm": "bucket",
+      "value": 16
+    },
+    {
+      "frame_index": 15,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 16,
+      "algorithm": "bucket",
+      "value": 17
+    },
+    {
+      "frame_index": 17,
+      "algorithm": "bucket",
+      "value": 18
+    },
+    {
+      "frame_index": 17,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 18,
+      "algorithm": "bucket",
+      "value": 19
+    },
+    {
+      "frame_index": 19,
+      "algorithm": "bucket",
+      "value": 20
+    },
+    {
+      "frame_index": 19,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 20,
+      "algorithm": "bucket",
+      "value": 21
+    },
+    {
+      "frame_index": 21,
+      "algorithm": "bucket",
+      "value": 22
+    },
+    {
+      "frame_index": 21,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 22,
+      "algorithm": "bucket",
+      "value": 23
+    },
+    {
+      "frame_index": 23,
+      "algorithm": "bucket",
+      "value": 24
+    },
+    {
+      "frame_index": 23,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 24,
+      "algorithm": "bucket",
+      "value": 25
+    },
+    {
+      "frame_index": 25,
+      "algorithm": "bucket",
+      "value": 26
+    },
+    {
+      "frame_index": 25,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 26,
+      "algorithm": "bucket",
+      "value": 27
+    },
+    {
+      "frame_index": 27,
+      "algorithm": "bucket",
+      "value": 28
+    },
+    {
+      "frame_index": 27,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 28,
+      "algorithm": "bucket",
+      "value": 29
+    },
+    {
+      "frame_index": 29,
+      "algorithm": "bucket",
+      "value": 30
+    },
+    {
+      "frame_index": 29,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 30,
+      "algorithm": "bucket",
+      "value": 31
+    },
+    {
+      "frame_index": 31,
+      "algorithm": "bucket",
+      "value": 32
+    },
+    {
+      "frame_index": 31,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 32,
+      "algorithm": "bucket",
+      "value": 33
+    },
+    {
+      "frame_index": 33,
+      "algorithm": "bucket",
+      "value": 34
+    },
+    {
+      "frame_index": 33,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 34,
+      "algorithm": "bucket",
+      "value": 35
+    },
+    {
+      "frame_index": 35,
+      "algorithm": "bucket",
+      "value": 36
+    },
+    {
+      "frame_index": 35,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 36,
+      "algorithm": "bucket",
+      "value": 37
+    },
+    {
+      "frame_index": 37,
+      "algorithm": "bucket",
+      "value": 38
+    },
+    {
+      "frame_index": 37,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 38,
+      "algorithm": "bucket",
+      "value": 39
+    },
+    {
+      "frame_index": 39,
+      "algorithm": "bucket",
+      "value": 40
+    },
+    {
+      "frame_index": 39,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 40,
+      "algorithm": "bucket",
+      "value": 41
+    },
+    {
+      "frame_index": 41,
+      "algorithm": "bucket",
+      "value": 42
+    },
+    {
+      "frame_index": 41,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 42,
+      "algorithm": "bucket",
+      "value": 43
+    },
+    {
+      "frame_index": 43,
+      "algorithm": "bucket",
+      "value": 44
+    },
+    {
+      "frame_index": 43,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 44,
+      "algorithm": "bucket",
+      "value": 45
+    },
+    {
+      "frame_index": 45,
+      "algorithm": "bucket",
+      "value": 46
+    },
+    {
+      "frame_index": 45,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 46,
+      "algorithm": "bucket",
+      "value": 47
+    },
+    {
+      "frame_index": 47,
+      "algorithm": "bucket",
+      "value": 48
+    },
+    {
+      "frame_index": 47,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 48,
+      "algorithm": "bucket",
+      "value": 49
+    },
+    {
+      "frame_index": 49,
+      "algorithm": "bucket",
+      "value": 50
+    },
+    {
+      "frame_index": 49,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 51,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 53,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 55,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 57,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 59,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 61,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 63,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 65,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 67,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 69,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 71,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 73,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 75,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 77,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 79,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 81,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 83,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 85,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 87,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 89,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 91,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 93,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 95,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 99,
+      "algorithm": "bucket",
+      "value": 1
+    },
+    {
+      "frame_index": 99,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 100,
+      "algorithm": "bucket",
+      "value": 2
+    },
+    {
+      "frame_index": 100,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 101,
+      "algorithm": "bucket",
+      "value": 3
+    },
+    {
+      "frame_index": 101,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 102,
+      "algorithm": "bucket",
+      "value": 4
+    },
+    {
+      "frame_index": 102,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 103,
+      "algorithm": "bucket",
+      "value": 5
+    },
+    {
+      "frame_index": 103,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 104,
+      "algorithm": "bucket",
+      "value": 6
+    },
+    {
+      "frame_index": 104,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 105,
+      "algorithm": "bucket",
+      "value": 7
+    },
+    {
+      "frame_index": 105,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 106,
+      "algorithm": "bucket",
+      "value": 8
+    },
+    {
+      "frame_index": 106,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 107,
+      "algorithm": "bucket",
+      "value": 9
+    },
+    {
+      "frame_index": 107,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 108,
+      "algorithm": "bucket",
+      "value": 10
+    },
+    {
+      "frame_index": 108,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 109,
+      "algorithm": "bucket",
+      "value": 11
+    },
+    {
+      "frame_index": 109,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 110,
+      "algorithm": "bucket",
+      "value": 12
+    },
+    {
+      "frame_index": 110,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 111,
+      "algorithm": "bucket",
+      "value": 13
+    },
+    {
+      "frame_index": 111,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 112,
+      "algorithm": "bucket",
+      "value": 14
+    },
+    {
+      "frame_index": 112,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 113,
+      "algorithm": "bucket",
+      "value": 15
+    },
+    {
+      "frame_index": 113,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 114,
+      "algorithm": "bucket",
+      "value": 16
+    },
+    {
+      "frame_index": 114,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 115,
+      "algorithm": "bucket",
+      "value": 17
+    },
+    {
+      "frame_index": 115,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 116,
+      "algorithm": "bucket",
+      "value": 18
+    },
+    {
+      "frame_index": 116,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 117,
+      "algorithm": "bucket",
+      "value": 19
+    },
+    {
+      "frame_index": 117,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 118,
+      "algorithm": "bucket",
+      "value": 20
+    },
+    {
+      "frame_index": 118,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 119,
+      "algorithm": "bucket",
+      "value": 21
+    },
+    {
+      "frame_index": 119,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 120,
+      "algorithm": "bucket",
+      "value": 22
+    },
+    {
+      "frame_index": 120,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 121,
+      "algorithm": "bucket",
+      "value": 23
+    },
+    {
+      "frame_index": 121,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 122,
+      "algorithm": "bucket",
+      "value": 24
+    },
+    {
+      "frame_index": 122,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 123,
+      "algorithm": "bucket",
+      "value": 25
+    },
+    {
+      "frame_index": 123,
+      "algorithm": "stalin",
+      "value": 25
+    },
+    {
+      "frame_index": 124,
+      "algorithm": "bucket",
+      "value": 26
+    },
+    {
+      "frame_index": 124,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 125,
+      "algorithm": "bucket",
+      "value": 27
+    },
+    {
+      "frame_index": 125,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 126,
+      "algorithm": "bucket",
+      "value": 28
+    },
+    {
+      "frame_index": 126,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 127,
+      "algorithm": "bucket",
+      "value": 29
+    },
+    {
+      "frame_index": 127,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 128,
+      "algorithm": "bucket",
+      "value": 30
+    },
+    {
+      "frame_index": 128,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 129,
+      "algorithm": "bucket",
+      "value": 31
+    },
+    {
+      "frame_index": 129,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 130,
+      "algorithm": "bucket",
+      "value": 32
+    },
+    {
+      "frame_index": 130,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 131,
+      "algorithm": "bucket",
+      "value": 33
+    },
+    {
+      "frame_index": 131,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 132,
+      "algorithm": "bucket",
+      "value": 34
+    },
+    {
+      "frame_index": 132,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 133,
+      "algorithm": "bucket",
+      "value": 35
+    },
+    {
+      "frame_index": 133,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 134,
+      "algorithm": "bucket",
+      "value": 36
+    },
+    {
+      "frame_index": 134,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 135,
+      "algorithm": "bucket",
+      "value": 37
+    },
+    {
+      "frame_index": 135,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 136,
+      "algorithm": "bucket",
+      "value": 38
+    },
+    {
+      "frame_index": 136,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 137,
+      "algorithm": "bucket",
+      "value": 39
+    },
+    {
+      "frame_index": 137,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 138,
+      "algorithm": "bucket",
+      "value": 40
+    },
+    {
+      "frame_index": 138,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 139,
+      "algorithm": "bucket",
+      "value": 41
+    },
+    {
+      "frame_index": 139,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 140,
+      "algorithm": "bucket",
+      "value": 42
+    },
+    {
+      "frame_index": 140,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 141,
+      "algorithm": "bucket",
+      "value": 43
+    },
+    {
+      "frame_index": 141,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 142,
+      "algorithm": "bucket",
+      "value": 44
+    },
+    {
+      "frame_index": 142,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 143,
+      "algorithm": "bucket",
+      "value": 45
+    },
+    {
+      "frame_index": 143,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 144,
+      "algorithm": "bucket",
+      "value": 46
+    },
+    {
+      "frame_index": 144,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 145,
+      "algorithm": "bucket",
+      "value": 47
+    },
+    {
+      "frame_index": 145,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 146,
+      "algorithm": "bucket",
+      "value": 48
+    },
+    {
+      "frame_index": 146,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 147,
+      "algorithm": "bucket",
+      "value": 49
+    },
+    {
+      "frame_index": 147,
+      "algorithm": "stalin",
+      "value": 50
+    },
+    {
+      "frame_index": 148,
+      "algorithm": "bucket",
+      "value": 50
+    },
+    {
+      "frame_index": 148,
+      "algorithm": "stalin",
+      "value": 50
+    }
+  ]
+}

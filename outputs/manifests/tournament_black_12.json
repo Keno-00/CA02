@@ -1,0 +1,3724 @@
+{
+  "seed": 12,
+  "title": "tournament_black",
+  "tournament": {
+    "entrants": [
+      "bubble",
+      "selection",
+      "quick",
+      "heap"
+    ],
+    "intro_hold_seconds": 2.0,
+    "matchup_hold_seconds": 1.0,
+    "outro_hold_seconds": 2.0,
+    "reset_grand_final": true
+  },
+  "battle": {
+    "bar_count": 8,
+    "battle_slots": 2,
+    "algorithms": [
+      "bubble",
+      "selection"
+    ],
+    "layout": "side_by_side",
+    "sequence_mode": "simultaneous",
+    "title": "tournament_black",
+    "audio_enabled": true,
+    "bar_sound_min_hz": 220,
+    "bar_sound_max_hz": 880
+  },
+  "render": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "end_hold_seconds": 2.0,
+    "antialias": true
+  },
+  "video": "outputs/videos/tournament_black_12.mp4",
+  "dataset": [
+    6,
+    8,
+    5,
+    7,
+    4,
+    3,
+    2,
+    1
+  ],
+  "frame_count": 1168,
+  "champion": "quick",
+  "audio_cues": [
+    {
+      "frame_index": 120,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 120,
+      "algorithm": "selection",
+      "value": 6
+    },
+    {
+      "frame_index": 121,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 121,
+      "algorithm": "selection",
+      "value": 6
+    },
+    {
+      "frame_index": 122,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 122,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 122,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 123,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 123,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 124,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 124,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 124,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 125,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 125,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 126,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 126,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 126,
+      "algorithm": "selection",
+      "value": 2
+    },
+    {
+      "frame_index": 127,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 127,
+      "algorithm": "selection",
+      "value": 6
+    },
+    {
+      "frame_index": 127,
+      "algorithm": "selection",
+      "value": 1
+    },
+    {
+      "frame_index": 128,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 128,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 128,
+      "algorithm": "selection",
+      "value": 8
+    },
+    {
+      "frame_index": 129,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 129,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 130,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 130,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 130,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 131,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 131,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 132,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 132,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 132,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 133,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 133,
+      "algorithm": "selection",
+      "value": 2
+    },
+    {
+      "frame_index": 134,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 134,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 134,
+      "algorithm": "selection",
+      "value": 8
+    },
+    {
+      "frame_index": 134,
+      "algorithm": "selection",
+      "value": 2
+    },
+    {
+      "frame_index": 135,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 135,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 136,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 136,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 137,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 137,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 137,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 138,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 138,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 139,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 139,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 139,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 140,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 140,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 140,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 141,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 141,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 141,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 142,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 142,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 143,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 143,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 143,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 144,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 144,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 145,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 145,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 145,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 146,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 146,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 146,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 147,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 147,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 148,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 148,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 148,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 149,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 149,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 149,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 150,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 150,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 150,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 151,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 151,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 152,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 152,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 152,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 152,
+      "algorithm": "selection",
+      "value": 6
+    },
+    {
+      "frame_index": 153,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 153,
+      "algorithm": "selection",
+      "value": 8
+    },
+    {
+      "frame_index": 154,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 154,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 154,
+      "algorithm": "selection",
+      "value": 8
+    },
+    {
+      "frame_index": 154,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 155,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 156,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 156,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 157,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 158,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 158,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 159,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 160,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 160,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 161,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 162,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 162,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 163,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 164,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 164,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 165,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 166,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 166,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 167,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 168,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 168,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 169,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 170,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 170,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 171,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 172,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 172,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 175,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 175,
+      "algorithm": "selection",
+      "value": 1
+    },
+    {
+      "frame_index": 176,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 176,
+      "algorithm": "selection",
+      "value": 2
+    },
+    {
+      "frame_index": 177,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 177,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 178,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 178,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 179,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 179,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 180,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 180,
+      "algorithm": "selection",
+      "value": 6
+    },
+    {
+      "frame_index": 181,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 181,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 182,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 182,
+      "algorithm": "selection",
+      "value": 8
+    },
+    {
+      "frame_index": 304,
+      "algorithm": "quick",
+      "value": 6
+    },
+    {
+      "frame_index": 304,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 305,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 305,
+      "algorithm": "heap",
+      "value": 3
+    },
+    {
+      "frame_index": 306,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 306,
+      "algorithm": "heap",
+      "value": 5
+    },
+    {
+      "frame_index": 307,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 307,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 308,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 308,
+      "algorithm": "heap",
+      "value": 8
+    },
+    {
+      "frame_index": 309,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 309,
+      "algorithm": "heap",
+      "value": 8
+    },
+    {
+      "frame_index": 310,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 310,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 311,
+      "algorithm": "quick",
+      "value": 6
+    },
+    {
+      "frame_index": 311,
+      "algorithm": "quick",
+      "value": 1
+    },
+    {
+      "frame_index": 311,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 311,
+      "algorithm": "heap",
+      "value": 8
+    },
+    {
+      "frame_index": 312,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 312,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 313,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 313,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 314,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 314,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 314,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 314,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 315,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 315,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 316,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 316,
+      "algorithm": "heap",
+      "value": 8
+    },
+    {
+      "frame_index": 316,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 317,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 317,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 317,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 318,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 318,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 319,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 319,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 319,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 319,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 320,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 320,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 321,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 321,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 321,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 322,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 322,
+      "algorithm": "quick",
+      "value": 6
+    },
+    {
+      "frame_index": 322,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 322,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 323,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 323,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 323,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 324,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 324,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 325,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 325,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 326,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 326,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 326,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 326,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 327,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 327,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 328,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 328,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 329,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 329,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 329,
+      "algorithm": "heap",
+      "value": 4
+    },
+    {
+      "frame_index": 330,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 330,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 330,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 330,
+      "algorithm": "heap",
+      "value": 3
+    },
+    {
+      "frame_index": 331,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 331,
+      "algorithm": "heap",
+      "value": 4
+    },
+    {
+      "frame_index": 332,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 332,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 332,
+      "algorithm": "heap",
+      "value": 3
+    },
+    {
+      "frame_index": 333,
+      "algorithm": "heap",
+      "value": 3
+    },
+    {
+      "frame_index": 333,
+      "algorithm": "heap",
+      "value": 5
+    },
+    {
+      "frame_index": 334,
+      "algorithm": "heap",
+      "value": 5
+    },
+    {
+      "frame_index": 334,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 335,
+      "algorithm": "heap",
+      "value": 4
+    },
+    {
+      "frame_index": 336,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 337,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 337,
+      "algorithm": "heap",
+      "value": 4
+    },
+    {
+      "frame_index": 338,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 339,
+      "algorithm": "heap",
+      "value": 4
+    },
+    {
+      "frame_index": 339,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 340,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 341,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 342,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 342,
+      "algorithm": "heap",
+      "value": 3
+    },
+    {
+      "frame_index": 343,
+      "algorithm": "heap",
+      "value": 3
+    },
+    {
+      "frame_index": 343,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 344,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 345,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 345,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 346,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 346,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 349,
+      "algorithm": "quick",
+      "value": 1
+    },
+    {
+      "frame_index": 349,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 350,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 350,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 351,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 351,
+      "algorithm": "heap",
+      "value": 3
+    },
+    {
+      "frame_index": 352,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 352,
+      "algorithm": "heap",
+      "value": 4
+    },
+    {
+      "frame_index": 353,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 353,
+      "algorithm": "heap",
+      "value": 5
+    },
+    {
+      "frame_index": 354,
+      "algorithm": "quick",
+      "value": 6
+    },
+    {
+      "frame_index": 354,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 355,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 355,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 356,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 356,
+      "algorithm": "heap",
+      "value": 8
+    },
+    {
+      "frame_index": 478,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 478,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 479,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 479,
+      "algorithm": "heap",
+      "value": 3
+    },
+    {
+      "frame_index": 480,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 480,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 480,
+      "algorithm": "heap",
+      "value": 5
+    },
+    {
+      "frame_index": 481,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 481,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 482,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 482,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 482,
+      "algorithm": "heap",
+      "value": 8
+    },
+    {
+      "frame_index": 483,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 483,
+      "algorithm": "heap",
+      "value": 8
+    },
+    {
+      "frame_index": 484,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 484,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 484,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 485,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 485,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 485,
+      "algorithm": "heap",
+      "value": 8
+    },
+    {
+      "frame_index": 486,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 486,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 486,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 487,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 487,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 488,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 488,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 488,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 488,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 489,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 489,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 490,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 490,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 490,
+      "algorithm": "heap",
+      "value": 8
+    },
+    {
+      "frame_index": 490,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 491,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 491,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 492,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 492,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 492,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 493,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 493,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 493,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 494,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 494,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 495,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 495,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 495,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 496,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 496,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 496,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 497,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 497,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 497,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 497,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 498,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 498,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 499,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 499,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 499,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 500,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 500,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 500,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 501,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 501,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 501,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 502,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 502,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 503,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 503,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 503,
+      "algorithm": "heap",
+      "value": 4
+    },
+    {
+      "frame_index": 504,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 504,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 504,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 504,
+      "algorithm": "heap",
+      "value": 3
+    },
+    {
+      "frame_index": 505,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 505,
+      "algorithm": "heap",
+      "value": 4
+    },
+    {
+      "frame_index": 506,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 506,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 506,
+      "algorithm": "heap",
+      "value": 3
+    },
+    {
+      "frame_index": 507,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 507,
+      "algorithm": "heap",
+      "value": 3
+    },
+    {
+      "frame_index": 507,
+      "algorithm": "heap",
+      "value": 5
+    },
+    {
+      "frame_index": 508,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 508,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 508,
+      "algorithm": "heap",
+      "value": 5
+    },
+    {
+      "frame_index": 508,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 509,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 509,
+      "algorithm": "heap",
+      "value": 4
+    },
+    {
+      "frame_index": 510,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 510,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 510,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 511,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 511,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 511,
+      "algorithm": "heap",
+      "value": 4
+    },
+    {
+      "frame_index": 512,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 512,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 512,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 513,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 513,
+      "algorithm": "heap",
+      "value": 4
+    },
+    {
+      "frame_index": 513,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 514,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 514,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 514,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 515,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 515,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 516,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 516,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 516,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 516,
+      "algorithm": "heap",
+      "value": 3
+    },
+    {
+      "frame_index": 517,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 517,
+      "algorithm": "heap",
+      "value": 3
+    },
+    {
+      "frame_index": 517,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 518,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 518,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 518,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 519,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 519,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 519,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 520,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 520,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 520,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 520,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 521,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 522,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 522,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 523,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 524,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 524,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 525,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 526,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 526,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 527,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 528,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 528,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 529,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 530,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 530,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 533,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 533,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 534,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 534,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 535,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 535,
+      "algorithm": "heap",
+      "value": 3
+    },
+    {
+      "frame_index": 536,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 536,
+      "algorithm": "heap",
+      "value": 4
+    },
+    {
+      "frame_index": 537,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 537,
+      "algorithm": "heap",
+      "value": 5
+    },
+    {
+      "frame_index": 538,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 538,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 539,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 539,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 540,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 540,
+      "algorithm": "heap",
+      "value": 8
+    },
+    {
+      "frame_index": 662,
+      "algorithm": "selection",
+      "value": 6
+    },
+    {
+      "frame_index": 662,
+      "algorithm": "quick",
+      "value": 6
+    },
+    {
+      "frame_index": 663,
+      "algorithm": "selection",
+      "value": 6
+    },
+    {
+      "frame_index": 663,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 664,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 664,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 665,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 665,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 666,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 666,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 667,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 667,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 668,
+      "algorithm": "selection",
+      "value": 2
+    },
+    {
+      "frame_index": 668,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 669,
+      "algorithm": "selection",
+      "value": 6
+    },
+    {
+      "frame_index": 669,
+      "algorithm": "selection",
+      "value": 1
+    },
+    {
+      "frame_index": 669,
+      "algorithm": "quick",
+      "value": 6
+    },
+    {
+      "frame_index": 669,
+      "algorithm": "quick",
+      "value": 1
+    },
+    {
+      "frame_index": 670,
+      "algorithm": "selection",
+      "value": 8
+    },
+    {
+      "frame_index": 670,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 671,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 671,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 672,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 672,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 672,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 673,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 673,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 674,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 674,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 675,
+      "algorithm": "selection",
+      "value": 2
+    },
+    {
+      "frame_index": 675,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 675,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 676,
+      "algorithm": "selection",
+      "value": 8
+    },
+    {
+      "frame_index": 676,
+      "algorithm": "selection",
+      "value": 2
+    },
+    {
+      "frame_index": 676,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 677,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 677,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 677,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 678,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 678,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 679,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 679,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 679,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 680,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 680,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 680,
+      "algorithm": "quick",
+      "value": 6
+    },
+    {
+      "frame_index": 681,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 681,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 682,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 682,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 682,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 683,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 683,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 684,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 684,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 684,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 685,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 685,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 686,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 686,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 687,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 687,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 687,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 688,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 688,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 688,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 689,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 689,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 690,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 690,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 690,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 691,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 691,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 692,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 693,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 694,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 694,
+      "algorithm": "selection",
+      "value": 6
+    },
+    {
+      "frame_index": 695,
+      "algorithm": "selection",
+      "value": 8
+    },
+    {
+      "frame_index": 696,
+      "algorithm": "selection",
+      "value": 8
+    },
+    {
+      "frame_index": 696,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 699,
+      "algorithm": "selection",
+      "value": 1
+    },
+    {
+      "frame_index": 699,
+      "algorithm": "quick",
+      "value": 1
+    },
+    {
+      "frame_index": 700,
+      "algorithm": "selection",
+      "value": 2
+    },
+    {
+      "frame_index": 700,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 701,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 701,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 702,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 702,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 703,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 703,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 704,
+      "algorithm": "selection",
+      "value": 6
+    },
+    {
+      "frame_index": 704,
+      "algorithm": "quick",
+      "value": 6
+    },
+    {
+      "frame_index": 705,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 705,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 706,
+      "algorithm": "selection",
+      "value": 8
+    },
+    {
+      "frame_index": 706,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 828,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 828,
+      "algorithm": "selection",
+      "value": 6
+    },
+    {
+      "frame_index": 829,
+      "algorithm": "heap",
+      "value": 3
+    },
+    {
+      "frame_index": 829,
+      "algorithm": "selection",
+      "value": 6
+    },
+    {
+      "frame_index": 830,
+      "algorithm": "heap",
+      "value": 5
+    },
+    {
+      "frame_index": 830,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 831,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 831,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 832,
+      "algorithm": "heap",
+      "value": 8
+    },
+    {
+      "frame_index": 832,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 833,
+      "algorithm": "heap",
+      "value": 8
+    },
+    {
+      "frame_index": 833,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 834,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 834,
+      "algorithm": "selection",
+      "value": 2
+    },
+    {
+      "frame_index": 835,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 835,
+      "algorithm": "heap",
+      "value": 8
+    },
+    {
+      "frame_index": 835,
+      "algorithm": "selection",
+      "value": 6
+    },
+    {
+      "frame_index": 835,
+      "algorithm": "selection",
+      "value": 1
+    },
+    {
+      "frame_index": 836,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 836,
+      "algorithm": "selection",
+      "value": 8
+    },
+    {
+      "frame_index": 837,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 837,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 838,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 838,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 838,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 839,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 839,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 840,
+      "algorithm": "heap",
+      "value": 8
+    },
+    {
+      "frame_index": 840,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 840,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 841,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 841,
+      "algorithm": "selection",
+      "value": 2
+    },
+    {
+      "frame_index": 842,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 842,
+      "algorithm": "selection",
+      "value": 8
+    },
+    {
+      "frame_index": 842,
+      "algorithm": "selection",
+      "value": 2
+    },
+    {
+      "frame_index": 843,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 843,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 843,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 844,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 844,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 845,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 845,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 846,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 846,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 846,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 847,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 847,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 847,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 848,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 848,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 848,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 849,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 849,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 850,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 850,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 850,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 851,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 851,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 852,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 852,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 853,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 853,
+      "algorithm": "heap",
+      "value": 4
+    },
+    {
+      "frame_index": 853,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 853,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 854,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 854,
+      "algorithm": "heap",
+      "value": 3
+    },
+    {
+      "frame_index": 854,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 855,
+      "algorithm": "heap",
+      "value": 4
+    },
+    {
+      "frame_index": 855,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 856,
+      "algorithm": "heap",
+      "value": 3
+    },
+    {
+      "frame_index": 856,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 857,
+      "algorithm": "heap",
+      "value": 3
+    },
+    {
+      "frame_index": 857,
+      "algorithm": "heap",
+      "value": 5
+    },
+    {
+      "frame_index": 857,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 857,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 858,
+      "algorithm": "heap",
+      "value": 5
+    },
+    {
+      "frame_index": 858,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 858,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 859,
+      "algorithm": "heap",
+      "value": 4
+    },
+    {
+      "frame_index": 859,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 860,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 860,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 860,
+      "algorithm": "selection",
+      "value": 6
+    },
+    {
+      "frame_index": 861,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 861,
+      "algorithm": "heap",
+      "value": 4
+    },
+    {
+      "frame_index": 861,
+      "algorithm": "selection",
+      "value": 8
+    },
+    {
+      "frame_index": 862,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 862,
+      "algorithm": "selection",
+      "value": 8
+    },
+    {
+      "frame_index": 862,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 863,
+      "algorithm": "heap",
+      "value": 4
+    },
+    {
+      "frame_index": 863,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 864,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 865,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 866,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 866,
+      "algorithm": "heap",
+      "value": 3
+    },
+    {
+      "frame_index": 867,
+      "algorithm": "heap",
+      "value": 3
+    },
+    {
+      "frame_index": 867,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 868,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 869,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 869,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 870,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 870,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 873,
+      "algorithm": "heap",
+      "value": 1
+    },
+    {
+      "frame_index": 873,
+      "algorithm": "selection",
+      "value": 1
+    },
+    {
+      "frame_index": 874,
+      "algorithm": "heap",
+      "value": 2
+    },
+    {
+      "frame_index": 874,
+      "algorithm": "selection",
+      "value": 2
+    },
+    {
+      "frame_index": 875,
+      "algorithm": "heap",
+      "value": 3
+    },
+    {
+      "frame_index": 875,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 876,
+      "algorithm": "heap",
+      "value": 4
+    },
+    {
+      "frame_index": 876,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 877,
+      "algorithm": "heap",
+      "value": 5
+    },
+    {
+      "frame_index": 877,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 878,
+      "algorithm": "heap",
+      "value": 6
+    },
+    {
+      "frame_index": 878,
+      "algorithm": "selection",
+      "value": 6
+    },
+    {
+      "frame_index": 879,
+      "algorithm": "heap",
+      "value": 7
+    },
+    {
+      "frame_index": 879,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 880,
+      "algorithm": "heap",
+      "value": 8
+    },
+    {
+      "frame_index": 880,
+      "algorithm": "selection",
+      "value": 8
+    },
+    {
+      "frame_index": 1002,
+      "algorithm": "quick",
+      "value": 6
+    },
+    {
+      "frame_index": 1002,
+      "algorithm": "selection",
+      "value": 6
+    },
+    {
+      "frame_index": 1003,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 1003,
+      "algorithm": "selection",
+      "value": 6
+    },
+    {
+      "frame_index": 1004,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 1004,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 1005,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 1005,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 1006,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 1006,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 1007,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 1007,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 1008,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 1008,
+      "algorithm": "selection",
+      "value": 2
+    },
+    {
+      "frame_index": 1009,
+      "algorithm": "quick",
+      "value": 6
+    },
+    {
+      "frame_index": 1009,
+      "algorithm": "quick",
+      "value": 1
+    },
+    {
+      "frame_index": 1009,
+      "algorithm": "selection",
+      "value": 6
+    },
+    {
+      "frame_index": 1009,
+      "algorithm": "selection",
+      "value": 1
+    },
+    {
+      "frame_index": 1010,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 1010,
+      "algorithm": "selection",
+      "value": 8
+    },
+    {
+      "frame_index": 1011,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 1011,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 1012,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 1012,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 1012,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 1013,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 1013,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 1014,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 1014,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 1015,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 1015,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 1015,
+      "algorithm": "selection",
+      "value": 2
+    },
+    {
+      "frame_index": 1016,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 1016,
+      "algorithm": "selection",
+      "value": 8
+    },
+    {
+      "frame_index": 1016,
+      "algorithm": "selection",
+      "value": 2
+    },
+    {
+      "frame_index": 1017,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 1017,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 1017,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 1018,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 1018,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 1019,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 1019,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 1019,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 1020,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 1020,
+      "algorithm": "quick",
+      "value": 6
+    },
+    {
+      "frame_index": 1020,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 1021,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 1021,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 1022,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 1022,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 1022,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 1023,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 1023,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 1024,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 1024,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 1024,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 1025,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 1025,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 1026,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 1026,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 1027,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 1027,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 1027,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 1028,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 1028,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 1028,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 1029,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 1029,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 1030,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 1030,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 1030,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 1031,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 1031,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 1032,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 1033,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 1034,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 1034,
+      "algorithm": "selection",
+      "value": 6
+    },
+    {
+      "frame_index": 1035,
+      "algorithm": "selection",
+      "value": 8
+    },
+    {
+      "frame_index": 1036,
+      "algorithm": "selection",
+      "value": 8
+    },
+    {
+      "frame_index": 1036,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 1039,
+      "algorithm": "quick",
+      "value": 1
+    },
+    {
+      "frame_index": 1039,
+      "algorithm": "selection",
+      "value": 1
+    },
+    {
+      "frame_index": 1040,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 1040,
+      "algorithm": "selection",
+      "value": 2
+    },
+    {
+      "frame_index": 1041,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 1041,
+      "algorithm": "selection",
+      "value": 3
+    },
+    {
+      "frame_index": 1042,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 1042,
+      "algorithm": "selection",
+      "value": 4
+    },
+    {
+      "frame_index": 1043,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 1043,
+      "algorithm": "selection",
+      "value": 5
+    },
+    {
+      "frame_index": 1044,
+      "algorithm": "quick",
+      "value": 6
+    },
+    {
+      "frame_index": 1044,
+      "algorithm": "selection",
+      "value": 6
+    },
+    {
+      "frame_index": 1045,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 1045,
+      "algorithm": "selection",
+      "value": 7
+    },
+    {
+      "frame_index": 1046,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 1046,
+      "algorithm": "selection",
+      "value": 8
+    }
+  ],
+  "timeline": [
+    {
+      "kind": "pause",
+      "caption": "tournament_black: bracket preview",
+      "hold_frames": 60
+    },
+    {
+      "kind": "pause",
+      "caption": "Qualifying: bubble vs selection",
+      "hold_frames": 60
+    },
+    {
+      "kind": "battle",
+      "caption": "Qualifying: bubble vs selection",
+      "hold_frames": 0
+    },
+    {
+      "kind": "pause",
+      "caption": "Qualifying complete: selection advances, bubble drops to losers",
+      "hold_frames": 60
+    },
+    {
+      "kind": "pause",
+      "caption": "Qualifying: quick vs heap",
+      "hold_frames": 60
+    },
+    {
+      "kind": "battle",
+      "caption": "Qualifying: quick vs heap",
+      "hold_frames": 0
+    },
+    {
+      "kind": "pause",
+      "caption": "Qualifying complete: quick advances, heap drops to losers",
+      "hold_frames": 60
+    },
+    {
+      "kind": "pause",
+      "caption": "Losers Round 1: bubble vs heap",
+      "hold_frames": 60
+    },
+    {
+      "kind": "battle",
+      "caption": "Losers Round 1: bubble vs heap",
+      "hold_frames": 0
+    },
+    {
+      "kind": "pause",
+      "caption": "Losers Round 1 complete: heap survives, bubble is eliminated",
+      "hold_frames": 60
+    },
+    {
+      "kind": "pause",
+      "caption": "Semifinals: selection vs quick",
+      "hold_frames": 60
+    },
+    {
+      "kind": "battle",
+      "caption": "Semifinals: selection vs quick",
+      "hold_frames": 0
+    },
+    {
+      "kind": "pause",
+      "caption": "Semifinals complete: quick advances, selection drops to losers",
+      "hold_frames": 60
+    },
+    {
+      "kind": "pause",
+      "caption": "Losers Round 2: heap vs selection",
+      "hold_frames": 60
+    },
+    {
+      "kind": "battle",
+      "caption": "Losers Round 2: heap vs selection",
+      "hold_frames": 0
+    },
+    {
+      "kind": "pause",
+      "caption": "Losers Round 2 complete: selection survives, heap is eliminated",
+      "hold_frames": 60
+    },
+    {
+      "kind": "pause",
+      "caption": "Grand Finals: quick vs selection",
+      "hold_frames": 60
+    },
+    {
+      "kind": "battle",
+      "caption": "Grand Finals: quick vs selection",
+      "hold_frames": 0
+    },
+    {
+      "kind": "pause",
+      "caption": "Grand Finals result: quick wins",
+      "hold_frames": 60
+    },
+    {
+      "kind": "pause",
+      "caption": "Champion crowned: quick",
+      "hold_frames": 60
+    }
+  ]
+}

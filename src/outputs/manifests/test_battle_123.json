@@ -1,0 +1,4100 @@
+{
+  "seed": 123,
+  "title": "test_battle",
+  "battle": {
+    "bar_count": 24,
+    "battle_slots": 2,
+    "algorithms": [
+      "bubble",
+      "quick"
+    ],
+    "layout": "stacked",
+    "sequence_mode": "simultaneous",
+    "title": "sorting_battle",
+    "audio_enabled": true,
+    "bar_sound_min_hz": 220,
+    "bar_sound_max_hz": 880
+  },
+  "render": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "end_hold_seconds": 1.5,
+    "antialias": true
+  },
+  "video": "outputs/videos/test_battle_123.mp4",
+  "dataset": [
+    17,
+    15,
+    8,
+    13,
+    19,
+    5,
+    23,
+    3,
+    24,
+    20,
+    2,
+    18,
+    12,
+    22,
+    14,
+    1,
+    9,
+    21,
+    11,
+    6,
+    10,
+    4,
+    7,
+    16
+  ],
+  "frames": 455,
+  "finish_order": [
+    "quick",
+    "bubble"
+  ],
+  "lane_stats": [
+    {
+      "algorithm": "bubble",
+      "comparisons": 266,
+      "swaps": 162,
+      "overwrites": 0,
+      "finish_frame": 428
+    },
+    {
+      "algorithm": "quick",
+      "comparisons": 79,
+      "swaps": 44,
+      "overwrites": 0,
+      "finish_frame": 123
+    }
+  ],
+  "audio_cues": [
+    {
+      "frame_index": 0,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 0,
+      "algorithm": "quick",
+      "value": 17
+    },
+    {
+      "frame_index": 1,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 1,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 1,
+      "algorithm": "quick",
+      "value": 15
+    },
+    {
+      "frame_index": 2,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 2,
+      "algorithm": "quick",
+      "value": 17
+    },
+    {
+      "frame_index": 2,
+      "algorithm": "quick",
+      "value": 15
+    },
+    {
+      "frame_index": 3,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 3,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 3,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 4,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 4,
+      "algorithm": "quick",
+      "value": 17
+    },
+    {
+      "frame_index": 4,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 5,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 5,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 5,
+      "algorithm": "quick",
+      "value": 13
+    },
+    {
+      "frame_index": 6,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 6,
+      "algorithm": "quick",
+      "value": 17
+    },
+    {
+      "frame_index": 6,
+      "algorithm": "quick",
+      "value": 13
+    },
+    {
+      "frame_index": 7,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 7,
+      "algorithm": "quick",
+      "value": 19
+    },
+    {
+      "frame_index": 8,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 8,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 8,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 9,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 9,
+      "algorithm": "quick",
+      "value": 17
+    },
+    {
+      "frame_index": 9,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 10,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 10,
+      "algorithm": "quick",
+      "value": 23
+    },
+    {
+      "frame_index": 11,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 11,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 11,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 12,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 12,
+      "algorithm": "quick",
+      "value": 19
+    },
+    {
+      "frame_index": 12,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 13,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 13,
+      "algorithm": "quick",
+      "value": 24
+    },
+    {
+      "frame_index": 14,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 14,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 14,
+      "algorithm": "quick",
+      "value": 20
+    },
+    {
+      "frame_index": 15,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 15,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 16,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 16,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 16,
+      "algorithm": "quick",
+      "value": 17
+    },
+    {
+      "frame_index": 16,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 17,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 17,
+      "algorithm": "quick",
+      "value": 18
+    },
+    {
+      "frame_index": 18,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 18,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 18,
+      "algorithm": "quick",
+      "value": 12
+    },
+    {
+      "frame_index": 19,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 19,
+      "algorithm": "quick",
+      "value": 23
+    },
+    {
+      "frame_index": 19,
+      "algorithm": "quick",
+      "value": 12
+    },
+    {
+      "frame_index": 20,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 20,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 20,
+      "algorithm": "quick",
+      "value": 22
+    },
+    {
+      "frame_index": 21,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 21,
+      "algorithm": "quick",
+      "value": 14
+    },
+    {
+      "frame_index": 22,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 22,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 22,
+      "algorithm": "quick",
+      "value": 19
+    },
+    {
+      "frame_index": 22,
+      "algorithm": "quick",
+      "value": 14
+    },
+    {
+      "frame_index": 23,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 23,
+      "algorithm": "quick",
+      "value": 1
+    },
+    {
+      "frame_index": 24,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 24,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 24,
+      "algorithm": "quick",
+      "value": 24
+    },
+    {
+      "frame_index": 24,
+      "algorithm": "quick",
+      "value": 1
+    },
+    {
+      "frame_index": 25,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 25,
+      "algorithm": "quick",
+      "value": 9
+    },
+    {
+      "frame_index": 26,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 26,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 26,
+      "algorithm": "quick",
+      "value": 20
+    },
+    {
+      "frame_index": 26,
+      "algorithm": "quick",
+      "value": 9
+    },
+    {
+      "frame_index": 27,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 27,
+      "algorithm": "quick",
+      "value": 21
+    },
+    {
+      "frame_index": 28,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 28,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 28,
+      "algorithm": "quick",
+      "value": 11
+    },
+    {
+      "frame_index": 29,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 29,
+      "algorithm": "quick",
+      "value": 17
+    },
+    {
+      "frame_index": 29,
+      "algorithm": "quick",
+      "value": 11
+    },
+    {
+      "frame_index": 30,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 30,
+      "algorithm": "bubble",
+      "value": 21
+    },
+    {
+      "frame_index": 30,
+      "algorithm": "quick",
+      "value": 6
+    },
+    {
+      "frame_index": 31,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 31,
+      "algorithm": "quick",
+      "value": 18
+    },
+    {
+      "frame_index": 31,
+      "algorithm": "quick",
+      "value": 6
+    },
+    {
+      "frame_index": 32,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 32,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 32,
+      "algorithm": "quick",
+      "value": 10
+    },
+    {
+      "frame_index": 33,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 33,
+      "algorithm": "quick",
+      "value": 23
+    },
+    {
+      "frame_index": 33,
+      "algorithm": "quick",
+      "value": 10
+    },
+    {
+      "frame_index": 34,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 34,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 34,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 35,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 35,
+      "algorithm": "quick",
+      "value": 22
+    },
+    {
+      "frame_index": 35,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 36,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 36,
+      "algorithm": "bubble",
+      "value": 10
+    },
+    {
+      "frame_index": 36,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 37,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 37,
+      "algorithm": "quick",
+      "value": 19
+    },
+    {
+      "frame_index": 37,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 38,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 38,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 38,
+      "algorithm": "quick",
+      "value": 24
+    },
+    {
+      "frame_index": 38,
+      "algorithm": "quick",
+      "value": 16
+    },
+    {
+      "frame_index": 39,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 39,
+      "algorithm": "quick",
+      "value": 15
+    },
+    {
+      "frame_index": 40,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 40,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 40,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 41,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 41,
+      "algorithm": "quick",
+      "value": 13
+    },
+    {
+      "frame_index": 42,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 42,
+      "algorithm": "bubble",
+      "value": 16
+    },
+    {
+      "frame_index": 42,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 43,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 43,
+      "algorithm": "quick",
+      "value": 15
+    },
+    {
+      "frame_index": 43,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 44,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 44,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 44,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 45,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 45,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 45,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 46,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 46,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 46,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 47,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 47,
+      "algorithm": "quick",
+      "value": 13
+    },
+    {
+      "frame_index": 47,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 48,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 48,
+      "algorithm": "quick",
+      "value": 12
+    },
+    {
+      "frame_index": 49,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 49,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 49,
+      "algorithm": "quick",
+      "value": 14
+    },
+    {
+      "frame_index": 50,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 50,
+      "algorithm": "quick",
+      "value": 1
+    },
+    {
+      "frame_index": 51,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 51,
+      "algorithm": "quick",
+      "value": 15
+    },
+    {
+      "frame_index": 51,
+      "algorithm": "quick",
+      "value": 1
+    },
+    {
+      "frame_index": 52,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 52,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 52,
+      "algorithm": "quick",
+      "value": 9
+    },
+    {
+      "frame_index": 53,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 53,
+      "algorithm": "quick",
+      "value": 11
+    },
+    {
+      "frame_index": 54,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 54,
+      "algorithm": "quick",
+      "value": 6
+    },
+    {
+      "frame_index": 55,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 55,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 55,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 55,
+      "algorithm": "quick",
+      "value": 6
+    },
+    {
+      "frame_index": 56,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 56,
+      "algorithm": "quick",
+      "value": 10
+    },
+    {
+      "frame_index": 57,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 57,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 57,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 58,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 58,
+      "algorithm": "quick",
+      "value": 13
+    },
+    {
+      "frame_index": 58,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 59,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 59,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 59,
+      "algorithm": "quick",
+      "value": 12
+    },
+    {
+      "frame_index": 59,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 60,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 60,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 61,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 61,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 61,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 62,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 62,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 62,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 63,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 63,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 63,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 64,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 64,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 64,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 65,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 65,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 65,
+      "algorithm": "quick",
+      "value": 1
+    },
+    {
+      "frame_index": 66,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 66,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 66,
+      "algorithm": "quick",
+      "value": 1
+    },
+    {
+      "frame_index": 67,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 67,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 67,
+      "algorithm": "quick",
+      "value": 6
+    },
+    {
+      "frame_index": 68,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 68,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 68,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 69,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 69,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 69,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 70,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 70,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 71,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 71,
+      "algorithm": "bubble",
+      "value": 21
+    },
+    {
+      "frame_index": 71,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 71,
+      "algorithm": "quick",
+      "value": 1
+    },
+    {
+      "frame_index": 72,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 72,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 73,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 73,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 73,
+      "algorithm": "quick",
+      "value": 6
+    },
+    {
+      "frame_index": 74,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 74,
+      "algorithm": "quick",
+      "value": 6
+    },
+    {
+      "frame_index": 74,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 75,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 75,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 75,
+      "algorithm": "quick",
+      "value": 14
+    },
+    {
+      "frame_index": 76,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 76,
+      "algorithm": "quick",
+      "value": 15
+    },
+    {
+      "frame_index": 77,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 77,
+      "algorithm": "bubble",
+      "value": 10
+    },
+    {
+      "frame_index": 77,
+      "algorithm": "quick",
+      "value": 9
+    },
+    {
+      "frame_index": 78,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 78,
+      "algorithm": "quick",
+      "value": 14
+    },
+    {
+      "frame_index": 78,
+      "algorithm": "quick",
+      "value": 9
+    },
+    {
+      "frame_index": 79,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 79,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 79,
+      "algorithm": "quick",
+      "value": 11
+    },
+    {
+      "frame_index": 80,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 80,
+      "algorithm": "quick",
+      "value": 15
+    },
+    {
+      "frame_index": 80,
+      "algorithm": "quick",
+      "value": 11
+    },
+    {
+      "frame_index": 81,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 81,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 81,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 82,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 82,
+      "algorithm": "quick",
+      "value": 14
+    },
+    {
+      "frame_index": 82,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 83,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 83,
+      "algorithm": "bubble",
+      "value": 16
+    },
+    {
+      "frame_index": 83,
+      "algorithm": "quick",
+      "value": 10
+    },
+    {
+      "frame_index": 84,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 84,
+      "algorithm": "quick",
+      "value": 15
+    },
+    {
+      "frame_index": 84,
+      "algorithm": "quick",
+      "value": 10
+    },
+    {
+      "frame_index": 85,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 85,
+      "algorithm": "quick",
+      "value": 13
+    },
+    {
+      "frame_index": 86,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 86,
+      "algorithm": "quick",
+      "value": 14
+    },
+    {
+      "frame_index": 86,
+      "algorithm": "quick",
+      "value": 12
+    },
+    {
+      "frame_index": 87,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 87,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 87,
+      "algorithm": "quick",
+      "value": 9
+    },
+    {
+      "frame_index": 88,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 88,
+      "algorithm": "quick",
+      "value": 11
+    },
+    {
+      "frame_index": 89,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 89,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 90,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 90,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 90,
+      "algorithm": "quick",
+      "value": 11
+    },
+    {
+      "frame_index": 90,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 91,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 91,
+      "algorithm": "quick",
+      "value": 11
+    },
+    {
+      "frame_index": 91,
+      "algorithm": "quick",
+      "value": 10
+    },
+    {
+      "frame_index": 92,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 92,
+      "algorithm": "quick",
+      "value": 9
+    },
+    {
+      "frame_index": 93,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 93,
+      "algorithm": "quick",
+      "value": 9
+    },
+    {
+      "frame_index": 93,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 94,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 94,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 94,
+      "algorithm": "quick",
+      "value": 15
+    },
+    {
+      "frame_index": 95,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 95,
+      "algorithm": "quick",
+      "value": 13
+    },
+    {
+      "frame_index": 96,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 96,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 96,
+      "algorithm": "quick",
+      "value": 15
+    },
+    {
+      "frame_index": 96,
+      "algorithm": "quick",
+      "value": 13
+    },
+    {
+      "frame_index": 97,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 97,
+      "algorithm": "quick",
+      "value": 15
+    },
+    {
+      "frame_index": 97,
+      "algorithm": "quick",
+      "value": 14
+    },
+    {
+      "frame_index": 98,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 98,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 98,
+      "algorithm": "quick",
+      "value": 20
+    },
+    {
+      "frame_index": 99,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 99,
+      "algorithm": "quick",
+      "value": 21
+    },
+    {
+      "frame_index": 100,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 100,
+      "algorithm": "quick",
+      "value": 17
+    },
+    {
+      "frame_index": 101,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 101,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 101,
+      "algorithm": "quick",
+      "value": 18
+    },
+    {
+      "frame_index": 102,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 102,
+      "algorithm": "quick",
+      "value": 23
+    },
+    {
+      "frame_index": 103,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 103,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 103,
+      "algorithm": "quick",
+      "value": 22
+    },
+    {
+      "frame_index": 104,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 104,
+      "algorithm": "quick",
+      "value": 19
+    },
+    {
+      "frame_index": 105,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 105,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 105,
+      "algorithm": "quick",
+      "value": 20
+    },
+    {
+      "frame_index": 106,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 106,
+      "algorithm": "quick",
+      "value": 21
+    },
+    {
+      "frame_index": 107,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 107,
+      "algorithm": "bubble",
+      "value": 21
+    },
+    {
+      "frame_index": 107,
+      "algorithm": "quick",
+      "value": 17
+    },
+    {
+      "frame_index": 108,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 108,
+      "algorithm": "quick",
+      "value": 20
+    },
+    {
+      "frame_index": 108,
+      "algorithm": "quick",
+      "value": 17
+    },
+    {
+      "frame_index": 109,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 109,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 109,
+      "algorithm": "quick",
+      "value": 18
+    },
+    {
+      "frame_index": 110,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 110,
+      "algorithm": "quick",
+      "value": 21
+    },
+    {
+      "frame_index": 110,
+      "algorithm": "quick",
+      "value": 18
+    },
+    {
+      "frame_index": 111,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 111,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 111,
+      "algorithm": "quick",
+      "value": 23
+    },
+    {
+      "frame_index": 112,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 112,
+      "algorithm": "quick",
+      "value": 22
+    },
+    {
+      "frame_index": 113,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 113,
+      "algorithm": "bubble",
+      "value": 10
+    },
+    {
+      "frame_index": 113,
+      "algorithm": "quick",
+      "value": 20
+    },
+    {
+      "frame_index": 113,
+      "algorithm": "quick",
+      "value": 19
+    },
+    {
+      "frame_index": 114,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 114,
+      "algorithm": "quick",
+      "value": 17
+    },
+    {
+      "frame_index": 115,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 115,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 115,
+      "algorithm": "quick",
+      "value": 21
+    },
+    {
+      "frame_index": 116,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 116,
+      "algorithm": "quick",
+      "value": 23
+    },
+    {
+      "frame_index": 117,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 117,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 117,
+      "algorithm": "quick",
+      "value": 22
+    },
+    {
+      "frame_index": 118,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 118,
+      "algorithm": "quick",
+      "value": 21
+    },
+    {
+      "frame_index": 118,
+      "algorithm": "quick",
+      "value": 20
+    },
+    {
+      "frame_index": 119,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 119,
+      "algorithm": "bubble",
+      "value": 16
+    },
+    {
+      "frame_index": 119,
+      "algorithm": "quick",
+      "value": 23
+    },
+    {
+      "frame_index": 120,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 120,
+      "algorithm": "quick",
+      "value": 22
+    },
+    {
+      "frame_index": 121,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 121,
+      "algorithm": "quick",
+      "value": 23
+    },
+    {
+      "frame_index": 121,
+      "algorithm": "quick",
+      "value": 21
+    },
+    {
+      "frame_index": 122,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 122,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 122,
+      "algorithm": "quick",
+      "value": 22
+    },
+    {
+      "frame_index": 123,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 124,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 125,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 125,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 126,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 127,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 128,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 129,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 129,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 130,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 131,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 131,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 132,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 133,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 133,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 134,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 135,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 136,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 136,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 137,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 138,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 138,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 139,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 140,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 140,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 141,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 142,
+      "algorithm": "bubble",
+      "value": 21
+    },
+    {
+      "frame_index": 143,
+      "algorithm": "bubble",
+      "value": 21
+    },
+    {
+      "frame_index": 143,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 144,
+      "algorithm": "bubble",
+      "value": 21
+    },
+    {
+      "frame_index": 145,
+      "algorithm": "bubble",
+      "value": 21
+    },
+    {
+      "frame_index": 145,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 146,
+      "algorithm": "bubble",
+      "value": 21
+    },
+    {
+      "frame_index": 147,
+      "algorithm": "bubble",
+      "value": 21
+    },
+    {
+      "frame_index": 147,
+      "algorithm": "bubble",
+      "value": 10
+    },
+    {
+      "frame_index": 148,
+      "algorithm": "bubble",
+      "value": 21
+    },
+    {
+      "frame_index": 149,
+      "algorithm": "bubble",
+      "value": 21
+    },
+    {
+      "frame_index": 149,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 150,
+      "algorithm": "bubble",
+      "value": 21
+    },
+    {
+      "frame_index": 151,
+      "algorithm": "bubble",
+      "value": 21
+    },
+    {
+      "frame_index": 151,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 152,
+      "algorithm": "bubble",
+      "value": 21
+    },
+    {
+      "frame_index": 153,
+      "algorithm": "bubble",
+      "value": 21
+    },
+    {
+      "frame_index": 153,
+      "algorithm": "bubble",
+      "value": 16
+    },
+    {
+      "frame_index": 154,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 155,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 155,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 156,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 157,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 158,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 158,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 159,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 160,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 161,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 162,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 162,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 163,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 164,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 165,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 165,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 166,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 167,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 168,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 168,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 169,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 170,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 170,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 171,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 172,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 172,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 173,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 174,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 175,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 175,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 176,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 177,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 177,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 178,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 179,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 179,
+      "algorithm": "bubble",
+      "value": 10
+    },
+    {
+      "frame_index": 180,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 181,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 181,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 182,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 183,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 183,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 184,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 185,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 185,
+      "algorithm": "bubble",
+      "value": 16
+    },
+    {
+      "frame_index": 186,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 187,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 188,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 188,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 189,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 190,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 191,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 192,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 192,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 193,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 194,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 195,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 195,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 196,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 197,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 198,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 198,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 199,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 200,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 200,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 201,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 202,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 202,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 203,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 204,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 205,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 205,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 206,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 207,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 207,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 208,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 209,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 209,
+      "algorithm": "bubble",
+      "value": 10
+    },
+    {
+      "frame_index": 210,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 211,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 211,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 212,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 213,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 213,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 214,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 215,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 215,
+      "algorithm": "bubble",
+      "value": 16
+    },
+    {
+      "frame_index": 216,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 217,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 217,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 218,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 219,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 220,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 221,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 221,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 222,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 223,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 224,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 224,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 225,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 226,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 227,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 227,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 228,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 229,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 229,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 230,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 231,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 231,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 232,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 233,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 234,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 234,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 235,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 236,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 236,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 237,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 238,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 238,
+      "algorithm": "bubble",
+      "value": 10
+    },
+    {
+      "frame_index": 239,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 240,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 240,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 241,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 242,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 242,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 243,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 244,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 244,
+      "algorithm": "bubble",
+      "value": 16
+    },
+    {
+      "frame_index": 245,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 246,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 247,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 248,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 248,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 249,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 250,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 251,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 251,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 252,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 253,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 254,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 254,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 255,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 256,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 256,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 257,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 258,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 258,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 259,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 260,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 261,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 261,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 262,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 263,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 263,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 264,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 265,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 265,
+      "algorithm": "bubble",
+      "value": 10
+    },
+    {
+      "frame_index": 266,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 267,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 267,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 268,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 269,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 269,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 270,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 271,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 271,
+      "algorithm": "bubble",
+      "value": 16
+    },
+    {
+      "frame_index": 272,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 273,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 274,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 274,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 275,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 276,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 277,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 278,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 279,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 280,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 280,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 281,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 282,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 282,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 283,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 284,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 285,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 285,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 286,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 287,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 287,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 288,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 289,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 289,
+      "algorithm": "bubble",
+      "value": 10
+    },
+    {
+      "frame_index": 290,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 291,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 291,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 292,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 293,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 293,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 294,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 295,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 296,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 296,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 297,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 298,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 299,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 300,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 301,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 302,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 302,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 303,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 304,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 304,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 305,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 306,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 307,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 307,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 308,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 309,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 309,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 310,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 311,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 311,
+      "algorithm": "bubble",
+      "value": 10
+    },
+    {
+      "frame_index": 312,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 313,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 313,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 314,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 315,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 315,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 316,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 317,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 318,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 319,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 320,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 321,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 322,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 322,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 323,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 324,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 324,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 325,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 326,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 327,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 327,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 328,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 329,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 329,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 330,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 331,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 331,
+      "algorithm": "bubble",
+      "value": 10
+    },
+    {
+      "frame_index": 332,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 333,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 333,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 334,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 335,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 335,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 336,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 337,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 338,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 339,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 340,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 341,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 341,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 342,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 343,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 344,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 345,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 345,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 346,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 347,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 347,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 348,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 349,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 349,
+      "algorithm": "bubble",
+      "value": 10
+    },
+    {
+      "frame_index": 350,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 351,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 351,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 352,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 353,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 353,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 354,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 355,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 356,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 357,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 358,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 358,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 359,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 360,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 361,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 362,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 363,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 363,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 364,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 365,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 365,
+      "algorithm": "bubble",
+      "value": 10
+    },
+    {
+      "frame_index": 366,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 367,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 367,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 368,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 369,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 369,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 370,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 371,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 372,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 373,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 373,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 374,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 375,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 376,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 377,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 378,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 378,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 379,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 380,
+      "algorithm": "bubble",
+      "value": 10
+    },
+    {
+      "frame_index": 381,
+      "algorithm": "bubble",
+      "value": 10
+    },
+    {
+      "frame_index": 381,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 382,
+      "algorithm": "bubble",
+      "value": 10
+    },
+    {
+      "frame_index": 383,
+      "algorithm": "bubble",
+      "value": 10
+    },
+    {
+      "frame_index": 383,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 384,
+      "algorithm": "bubble",
+      "value": 10
+    },
+    {
+      "frame_index": 385,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 386,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 386,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 387,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 388,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 389,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 390,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 391,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 391,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 392,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 393,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 394,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 394,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 395,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 396,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 396,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 397,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 398,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 399,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 400,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 401,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 402,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 403,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 404,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 404,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 405,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 406,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 406,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 407,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 408,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 409,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 410,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 411,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 412,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 413,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 413,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 414,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 415,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 416,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 417,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 418,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 419,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 420,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 420,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 421,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 422,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 423,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 424,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 425,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 426,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 427,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 430,
+      "algorithm": "bubble",
+      "value": 1
+    },
+    {
+      "frame_index": 430,
+      "algorithm": "quick",
+      "value": 1
+    },
+    {
+      "frame_index": 431,
+      "algorithm": "bubble",
+      "value": 2
+    },
+    {
+      "frame_index": 431,
+      "algorithm": "quick",
+      "value": 2
+    },
+    {
+      "frame_index": 432,
+      "algorithm": "bubble",
+      "value": 3
+    },
+    {
+      "frame_index": 432,
+      "algorithm": "quick",
+      "value": 3
+    },
+    {
+      "frame_index": 433,
+      "algorithm": "bubble",
+      "value": 4
+    },
+    {
+      "frame_index": 433,
+      "algorithm": "quick",
+      "value": 4
+    },
+    {
+      "frame_index": 434,
+      "algorithm": "bubble",
+      "value": 5
+    },
+    {
+      "frame_index": 434,
+      "algorithm": "quick",
+      "value": 5
+    },
+    {
+      "frame_index": 435,
+      "algorithm": "bubble",
+      "value": 6
+    },
+    {
+      "frame_index": 435,
+      "algorithm": "quick",
+      "value": 6
+    },
+    {
+      "frame_index": 436,
+      "algorithm": "bubble",
+      "value": 7
+    },
+    {
+      "frame_index": 436,
+      "algorithm": "quick",
+      "value": 7
+    },
+    {
+      "frame_index": 437,
+      "algorithm": "bubble",
+      "value": 8
+    },
+    {
+      "frame_index": 437,
+      "algorithm": "quick",
+      "value": 8
+    },
+    {
+      "frame_index": 438,
+      "algorithm": "bubble",
+      "value": 9
+    },
+    {
+      "frame_index": 438,
+      "algorithm": "quick",
+      "value": 9
+    },
+    {
+      "frame_index": 439,
+      "algorithm": "bubble",
+      "value": 10
+    },
+    {
+      "frame_index": 439,
+      "algorithm": "quick",
+      "value": 10
+    },
+    {
+      "frame_index": 440,
+      "algorithm": "bubble",
+      "value": 11
+    },
+    {
+      "frame_index": 440,
+      "algorithm": "quick",
+      "value": 11
+    },
+    {
+      "frame_index": 441,
+      "algorithm": "bubble",
+      "value": 12
+    },
+    {
+      "frame_index": 441,
+      "algorithm": "quick",
+      "value": 12
+    },
+    {
+      "frame_index": 442,
+      "algorithm": "bubble",
+      "value": 13
+    },
+    {
+      "frame_index": 442,
+      "algorithm": "quick",
+      "value": 13
+    },
+    {
+      "frame_index": 443,
+      "algorithm": "bubble",
+      "value": 14
+    },
+    {
+      "frame_index": 443,
+      "algorithm": "quick",
+      "value": 14
+    },
+    {
+      "frame_index": 444,
+      "algorithm": "bubble",
+      "value": 15
+    },
+    {
+      "frame_index": 444,
+      "algorithm": "quick",
+      "value": 15
+    },
+    {
+      "frame_index": 445,
+      "algorithm": "bubble",
+      "value": 16
+    },
+    {
+      "frame_index": 445,
+      "algorithm": "quick",
+      "value": 16
+    },
+    {
+      "frame_index": 446,
+      "algorithm": "bubble",
+      "value": 17
+    },
+    {
+      "frame_index": 446,
+      "algorithm": "quick",
+      "value": 17
+    },
+    {
+      "frame_index": 447,
+      "algorithm": "bubble",
+      "value": 18
+    },
+    {
+      "frame_index": 447,
+      "algorithm": "quick",
+      "value": 18
+    },
+    {
+      "frame_index": 448,
+      "algorithm": "bubble",
+      "value": 19
+    },
+    {
+      "frame_index": 448,
+      "algorithm": "quick",
+      "value": 19
+    },
+    {
+      "frame_index": 449,
+      "algorithm": "bubble",
+      "value": 20
+    },
+    {
+      "frame_index": 449,
+      "algorithm": "quick",
+      "value": 20
+    },
+    {
+      "frame_index": 450,
+      "algorithm": "bubble",
+      "value": 21
+    },
+    {
+      "frame_index": 450,
+      "algorithm": "quick",
+      "value": 21
+    },
+    {
+      "frame_index": 451,
+      "algorithm": "bubble",
+      "value": 22
+    },
+    {
+      "frame_index": 451,
+      "algorithm": "quick",
+      "value": 22
+    },
+    {
+      "frame_index": 452,
+      "algorithm": "bubble",
+      "value": 23
+    },
+    {
+      "frame_index": 452,
+      "algorithm": "quick",
+      "value": 23
+    },
+    {
+      "frame_index": 453,
+      "algorithm": "bubble",
+      "value": 24
+    },
+    {
+      "frame_index": 453,
+      "algorithm": "quick",
+      "value": 24
+    }
+  ]
+}

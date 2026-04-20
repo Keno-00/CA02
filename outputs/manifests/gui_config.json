@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "single": {
+    "seed": "123231",
+    "title": "normal",
+    "hold_seconds": "2.0",
+    "orientation": "portrait",
+    "bar_count": "8",
+    "battle_slots": 2,
+    "layout": "stacked",
+    "sequence_mode": "simultaneous",
+    "bogo_grace_seconds": "40",
+    "intro_enabled": true,
+    "intro_prompt_text": "Subscribe to +1 luck to bogo",
+    "intro_name_vs_step_seconds": "0.7",
+    "intro_algo_image_step_seconds": "1",
+    "intro_prompt_hold_seconds": "1",
+    "intro_assets_root": "assets/intro",
+    "algorithms": [
+      "bogo",
+      "selection"
+    ]
+  },
+  "tournament": {
+    "seed": "2981273",
+    "title": "10 Algorithms fight to find out the BEST Algorithm",
+    "hold_seconds": "2.0",
+    "intro_hold_seconds": "2.0",
+    "matchup_hold_seconds": "2.0",
+    "outro_hold_seconds": "2.0",
+    "bar_count": "48",
+    "bogo_grace_seconds": "6.0",
+    "layout": "stacked",
+    "win_condition": "faster",
+    "entrants": [
+      "bubble",
+      "cocktail",
+      "gnome",
+      "insertion",
+      "binary_insertion",
+      "selection",
+      "double_selection",
+      "merge",
+      "heap",
+      "bucket"
+    ]
+  },
+  "full": {
+    "base_seed": "20260321",
+    "per_run": "10"
+  }
+}
